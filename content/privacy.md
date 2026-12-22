@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective November 27, 2026**
+**Effective December 22, 2026**
 
 FellowHaven is a free app that helps local churches in your city share what they need and help each other. It's made by Theos Preparation LLC in Cincinnati, Ohio ("we" or "us"). This policy explains, in plain English, what information FellowHaven collects, why, and what you can do about it.
 
@@ -15,9 +15,9 @@ FellowHaven is a free app that helps local churches in your city share what they
 
 **Your account.** Churches sign in with an email address and password. Sign-in is handled by Google Firebase Authentication. We never see your password; Firebase stores it in a protected (hashed) form. Like most online services, Firebase also records technical details such as IP addresses to keep sign-in secure and prevent abuse.
 
-**Your church profile.** When your church posts its first need, you add your church's name, city and state, and a contact email, a phone number or both. You choose which contact details to share, and you can edit them anytime in the app.
+**Your church profile.** When your church posts its first need, you add your church's name, city and state, and a contact email, a phone number or both. You choose which contact details to share, and you can edit them anytime in the app. You can also add a church logo if you like. The app compresses the image on your phone and removes its hidden photo data (EXIF), including location and camera details, before uploading it. Your logo is shown next to your church's name on the needs you post and the responses you send while signed in.
 
-**Needs.** What your church posts: a title, a short summary, details, a category, an optional "needed by" date, and your church's name, city and state.
+**Needs.** What your church posts: a title, a short summary, details, a category, an optional "needed by" date, and your church's name, city and state. You can also attach a photo if you like. The app compresses it on your phone and removes its hidden photo data (EXIF), including location and camera details, before uploading it. The photo is public on the needs board along with the need.
 
 **Responses.** When someone responds to a need, they send their name, their church's name and a short message. If they're signed in, the response is also linked to their account, so they can find it again under "My responses" and delete it there anytime. You don't need an account to respond; if you're not signed in, you also give a phone number or email so the church can reach you. A response sent without an account isn't linked to anyone, so it can't be deleted in the app; email us and we'll remove it. The church that posted the need can also delete any response to it.
 
@@ -35,7 +35,8 @@ Only to run the needs board and connect churches with each other: to let churche
 
 ## Who sees what
 
-- **Needs are public.** Anyone using the app can see posted needs, along with the posting church's name, city and state.
+- **Needs are public.** Anyone using the app can see posted needs, along with the posting church's name, city and state, and the photo if the church attached one. Please don't post a photo you wouldn't want everyone to see.
+- **Church logos are public.** If your church adds a logo, it's shown wherever your church's name appears on needs and responses.
 - **Your church's contact info.** The email and phone your church chooses to share are shown to anyone who responds to one of your needs, and to churches you respond to while signed in. Please treat them as public, and share only contact details you're comfortable with, like your church office's.
 - **Responses are private.** A response is seen only by the church that posted the need and by the person who sent it (if they were signed in).
 - **Reports** are seen only by us, to decide whether a post should be hidden.
@@ -57,9 +58,12 @@ In the app, go to **Settings > Delete account** (also under Account) and confirm
 
 - your sign-in account,
 - your church's profile and contact info,
+- your church's logo, if you uploaded one,
 - your list of hidden churches,
-- every need your church posted, along with all the responses to them,
+- every need your church posted, along with all the photos attached to them and all the responses to them,
 - every response you sent to other churches' needs while signed in.
+
+You don't have to delete your account to remove a photo: deleting a single need also permanently deletes its photo.
 
 A few things stay:
 

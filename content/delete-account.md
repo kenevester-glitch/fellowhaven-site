@@ -1,5 +1,7 @@
 # Delete your FellowHaven account
 
+**Effective December 22, 2026**
+
 You can delete your church's FellowHaven account anytime, right in the app.
 
 ## In the app
@@ -19,9 +21,12 @@ If you can't get into the app, email **office@theospreparation.com** from the ad
 
 - Your sign-in account (email and password)
 - Your church's profile and contact info
+- Your church's logo, if you uploaded one
 - Your list of hidden churches
-- Every need your church posted, with all the responses to them
+- Every need your church posted, with all the photos attached to them and all the responses to them
 - Every response you sent to other churches' needs while signed in
+
+Deleting a single need in the app also permanently deletes its photo.
 
 ## What stays
 
